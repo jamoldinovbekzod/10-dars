@@ -281,9 +281,9 @@
 // }
 // console.log(guruhlash(products));
 
-
 // 15. Har bir kategoriyadagi mahsulotlar soni: Har bir kategoriya nomini kalit va undagi mahsulotlar
 // sonini qiymat qilib qaytaruvchi obyekt hosil qiling.
+
 // 16. Juft va toq sonlarni ajratish: Raqamli massivni qabul qilib, { even: [...], odd: [...] }
 // ko'rinishida juft va toq sonlarga ajratib beruvchi funksiya yozing.
 
@@ -304,10 +304,54 @@
 // 17. Ikkinchi eng katta son: Raqamli massiv ichidan eng katta sondan keyingi ikkinchi eng katta
 // sonni topib qaytaruvchi funksiya tuzing.
 
+// function ikkinchiKatta(arr) {
+//     let max = arr[0];
+//     let ikkinchi = arr[1];
+//     if (ikkinchi > max) {
+//         let vaqtincha = max;
+//         max = ikkinchi;
+//         ikkinchi = vaqtincha;
+//     }
+//     for (let i = 2; i < arr.length; i++) {
+//         if (arr[i] > max) {
+//             ikkinchi = max;
+//             max = arr[i];
+//         } else if (arr[i] > ikkinchi && arr[i] < max) {
+//             ikkinchi = arr[i];
+//         }
+//     }
+//     return ikkinchi;
+// }
+// console.log(ikkinchiKatta([10, 5, 30, 20, 40]));
+
 // 18. Massivni tekislash (Flatten): Ichma-ich joylashgan sonli massivlarni (masalan, [1, [2, 3],
 // [4, [5]]] ) bitta oddiy massivga ( [1, 2, 3, 4, 5] ) aylantiruvchi funksiya yozing.
+
 // 19. Eng ko'p takrorlangan element: Massivda eng ko'p uchraydigan elementni va u necha marta
 // takrorlanganini aniqlovchi funksiya yozing.
+
+// function takror(arr) {
+//     let maxSon = arr[0];
+//     let maxSoni = 0;
+//     for (let i = 0; i < arr.length; i++) {
+//         let sanoq = 0;
+//         for (let j = 0; j < arr.length; j++) {
+//             if (arr[i] === arr[j]) {
+//                 sanoq++;
+//             }
+//         }
+//         if (sanoq > maxSoni) {
+//             maxSoni = sanoq;
+//             maxSon = arr[i];
+//         }
+//     }
+//     return {
+//         son: maxSon,
+//         takrorlanish: maxSoni,
+//     };
+// }
+// console.log(takror([1, 2, 3, 2, 4, 2, 5, 3]));
+
 // 20. Nomi bo'yicha qidiruv va o'rtacha narx: Berilgan kalit so'z (masalan, "smart" yoki "quloq" )
 // nomi tarkibida uchraydigan mahsulotlarni toping va agar topilsa, ularning o'rtacha narxini ham
 // hisoblab qaytaring
